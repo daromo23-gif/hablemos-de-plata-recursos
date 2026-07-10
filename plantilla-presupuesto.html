@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plantilla: Presupuesto por categorías + metas · Hablemos de plata</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eceef2; font-family: 'Poppins', system-ui, sans-serif; color: #23283b; line-height: 1.65; font-size: 0.95rem; }
+    .hoja { max-width: 46rem; margin: 1.5rem auto 3rem; background: #fff; border-radius: 14px; box-shadow: 0 2px 14px rgba(16,23,58,0.08); overflow: hidden; }
+    .encabezado { background: #10173a; padding: 1.4rem 2rem; }
+    .encabezado .logo { color: #e62a8d; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; text-shadow: 0 0 12px rgba(230,42,141,0.45); }
+    .encabezado h1 { color: #fff; font-size: 1.4rem; margin: 0.4rem 0 0; line-height: 1.35; }
+    .contenido { padding: 2rem; }
+    .intro { color: #646880; font-size: 0.9rem; border-left: 4px solid #e62a8d; padding: 0.4rem 1rem; margin-bottom: 1.8rem; background: #fdf0f7; }
+    h2 { color: #10173a; font-size: 1.05rem; margin: 1.8rem 0 0.6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th { background: #10173a; color: #fff; padding: 0.5rem 0.6rem; text-align: left; font-weight: 600; }
+    td { border: 1px solid #ece9f1; padding: 0.55rem 0.6rem; height: 1.9rem; }
+    td.cat { color: #23283b; font-weight: 600; width: 34%; }
+    tr.destacada td { background: #fdf0f7; }
+    tr.destacada td.cat { color: #c11a73; }
+    .regla { background: #fdf0f7; border-radius: 10px; padding: 1rem 1.3rem; margin: 1.2rem 0; font-size: 0.9rem; }
+    .campo { border-bottom: 1.5px solid #c9cbd6; min-height: 1.9rem; margin: 0.5rem 0 1rem; }
+    .metas { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin-top: 0.8rem; }
+    .meta-caja { border: 1px solid #ece9f1; border-top: 4px solid #e62a8d; border-radius: 10px; padding: 0.9rem 1.1rem; }
+    .meta-caja h3 { margin: 0 0 0.3rem; font-size: 0.9rem; color: #10173a; }
+    .meta-caja .campo { min-height: 3.2rem; }
+    .pie { padding: 1rem 2rem 1.5rem; font-size: 0.75rem; color: #9aa0b5; background: #fafafa; }
+    .acciones { text-align: center; margin: 1.2rem 0 0; }
+    .acciones button { padding: 0.7rem 1.6rem; background: #e62a8d; color: #fff; border: none; border-radius: 10px; font-family: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
+    .acciones button:hover { background: #c11a73; }
+    @media print {
+      body { background: #fff; }
+      .hoja { box-shadow: none; margin: 0; border-radius: 0; max-width: none; }
+      .acciones { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hoja">
+    <div class="encabezado">
+      <span class="logo">💰 Hablemos de plata</span>
+      <h1>Plantilla: Presupuesto por categorías + metas semanales, mensuales y anuales</h1>
+    </div>
+    <div class="contenido">
+      <p class="intro">La herramienta del hábito del episodio 242: el 66% de los millonarios del estudio de Stanley y Danco presupuestan por categorías y ponen metas medibles. Los PAR le dedican 8 horas al mes — una hora por cada día del fin de semana. Esta hoja es esa hora.</p>
+
+      <div class="regla">
+        <strong>Regla #1 — Pagate primero.</strong> Antes de presupuestar un solo gasto, apartá entre el 15% y el 25% de tu ingreso para vos del futuro (ahorro/inversión). Los PAR viven con lo que queda — no al revés.
+      </div>
+
+      <h2>Mes: ________________ &nbsp;&nbsp;&nbsp; Ingreso total del mes: ________________</h2>
+
+      <table>
+        <tr><th>Categoría</th><th>Presupuestado</th><th>Real</th><th>Diferencia</th></tr>
+        <tr class="destacada"><td class="cat">💰 Yo del futuro (15–25%) — se paga PRIMERO</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Vivienda (alquiler/hipoteca, servicios)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Alimentación (súper + comidas fuera, separalas)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Transporte (gasolina, pases, Uber)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Deudas (tarjetas, préstamos — el corte COMPLETO)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Salud y seguros</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Educación (cursos, libros — la mejor inversión)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Hijos / familia</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Anuales prorrateados (marchamo, renta, escolar ÷ 12)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Disfrute (sin culpa — pero con número)</td><td></td><td></td><td></td></tr>
+        <tr><td class="cat">Otros: ________________</td><td></td><td></td><td></td></tr>
+        <tr class="destacada"><td class="cat">TOTAL (debe ser ≤ ingreso: la ecuación imbatible)</td><td></td><td></td><td></td></tr>
+      </table>
+
+      <div class="regla">
+        <strong>La ecuación imbatible</strong> (Dave Ramsey, citado en el episodio): <em>si gastás menos de lo que ganás, tenés más para invertir.</em> Funciona como el déficit calórico: nadie puede discutirla. Si el TOTAL supera tu ingreso, algo de esta tabla sobra.
+      </div>
+
+      <h2>🎯 Mis metas (lo que no se mide no se puede mejorar)</h2>
+      <div class="metas">
+        <div class="meta-caja"><h3>Esta semana</h3><div class="campo"></div></div>
+        <div class="meta-caja"><h3>Este mes</h3><div class="campo"></div></div>
+        <div class="meta-caja"><h3>Este año</h3><div class="campo"></div></div>
+      </div>
+
+      <h2>📅 Mis 8 horas del mes (agendalas ya)</h2>
+      <p style="font-size:0.88rem; color:#646880">Una hora cada sábado y domingo. Escribí el día y la hora — si no está en el calendario, no existe:</p>
+      <div class="campo"></div>
+
+      <div class="acciones"><button onclick="window.print()">🖨️ Imprimir o guardar como PDF</button></div>
+    </div>
+    <div class="pie">
+      Recurso gratuito del podcast Hablemos de plata (Liber Financultura) · Basado en el episodio E242 y el estudio de <em>El millonario de la puerta de al lado</em> (Stanley &amp; Danko) · <a href="index.html" style="color:#9aa0b5">hub de recursos</a>
+    </div>
+  </div>
+</body>
+</html>
