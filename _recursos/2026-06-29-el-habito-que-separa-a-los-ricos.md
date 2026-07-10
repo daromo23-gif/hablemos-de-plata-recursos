@@ -6,6 +6,7 @@ episodio: https://www.youtube.com/watch?v=2zzUDHM2xUM
 episodio_titulo: "E242 El hábito que separa a los ricos del resto"
 cliente: hablemos-de-plata
 descargable: "Plantilla: presupuesto por categorías + metas semanales, mensuales y anuales"
+demo_recurso: presupuesto
 ---
 
 No es un don. No es herencia. No es que vengan de familia con plata. Un estudio siguió a más de **1.000 millonarios durante 20 años** — es la base del libro *El millonario de la puerta de al lado*, de Stanley y Danko — y encontró que lo que separa a los que construyen patrimonio del resto es un hábito. Uno que podés adoptar hoy, tengas la edad que tengas y ganés lo que ganés.

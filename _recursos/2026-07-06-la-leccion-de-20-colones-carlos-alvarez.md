@@ -6,6 +6,7 @@ episodio: https://www.youtube.com/watch?v=P9RA9D6QnAE
 episodio_titulo: "E243 Invitado especial: Carlos Álvarez"
 cliente: hablemos-de-plata
 descargable: "Guía: 7 creencias limitantes sobre la plata (y cómo no pasárselas a tus hijos)"
+demo_recurso: creencias
 ---
 
 Cartago, década de los 70. Un niño de 8 años pasa la semana ayudándole a su papá a lavar papas en el galerón del tío. El sábado a las 2 de la tarde, cuando pagan a los peones, el tío Callí saca un billete de 20 colones y se lo entrega con una frase:

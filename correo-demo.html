@@ -52,7 +52,7 @@
   <div class="banner-demo"><strong>DEMO</strong> — Así se ve el correo que recibe el oyente segundos después de dejar su email. Con HubSpot conectado, este envío es automático.</div>
   <div class="inbox">
     <div class="correo">
-      <div class="asunto">📥 Tu plantilla: Acuerdo de reglas de plata entre socios</div>
+      <div class="asunto" id="asunto">📥 Tu plantilla: Acuerdo de reglas de plata entre socios</div>
       <div class="remitente">
         <div class="avatar">H</div>
         <div class="datos"><strong>Hablemos de plata</strong><br>recursos@liberfinancultura.com · para mí</div>
@@ -62,9 +62,9 @@
         <div class="cuerpo-header"><span>💰 Hablemos de plata</span></div>
         <div class="cuerpo-texto">
           <p>¡Pura vida!</p>
-          <p>Aquí está lo que pediste: la plantilla <strong>"Acuerdo de reglas de plata entre socios"</strong> — las reglas que Daniel Moreno contó en el episodio 238, listas para llenar y firmar con tus socios <em>antes</em> de que llegue la primera plata.</p>
-          <p style="text-align:center"><a class="boton-descarga" href="plantilla-acuerdo-socios.html">Descargar mi plantilla →</a></p>
-          <p>Un consejo de los que sí saben: no la guardés "para después". La regla #1 se aplica en 20 minutos y es la que sostiene a todas las demás.</p>
+          <p id="descripcion">Aquí está lo que pediste: la plantilla <strong>"Acuerdo de reglas de plata entre socios"</strong> — las reglas que Daniel Moreno contó en el episodio 238, listas para llenar y firmar con tus socios <em>antes</em> de que llegue la primera plata.</p>
+          <p style="text-align:center"><a class="boton-descarga" id="boton" href="plantilla-acuerdo-socios.html">Descargar mi plantilla →</a></p>
+          <p id="consejo">Un consejo de los que sí saben: no la guardés "para después". La regla #1 se aplica en 20 minutos y es la que sostiene a todas las demás.</p>
           <p class="ps"><strong>P.D.</strong> Cada lunes sale episodio nuevo — y cada episodio trae su recurso gratis. Los tenés todos en <a href="index.html">el hub de recursos</a>. Y si querés la receta completa de los 7 pasos hacia tu libertad financiera, conocé <a href="https://liberfinancultura.com/masterkit/?utm_source=recursos&utm_medium=email&utm_campaign=podcast">MasterKit</a>.</p>
         </div>
       </div>
@@ -75,5 +75,45 @@
     </div>
     <span class="volver"><a href="index.html">← Volver al hub de recursos</a></span>
   </div>
+  <script>
+    // El parámetro ?r= define qué descargable muestra el correo (default: socios)
+    var recursos = {
+      socios: {
+        asunto: "📥 Tu plantilla: Acuerdo de reglas de plata entre socios",
+        descripcion: 'Aquí está lo que pediste: la plantilla <strong>"Acuerdo de reglas de plata entre socios"</strong> — las reglas que Daniel Moreno contó en el episodio 238, listas para llenar y firmar con tus socios <em>antes</em> de que llegue la primera plata.',
+        boton: "Descargar mi plantilla →",
+        href: "plantilla-acuerdo-socios.html",
+        consejo: 'Un consejo de los que sí saben: no la guardés "para después". La regla #1 se aplica en 20 minutos y es la que sostiene a todas las demás.'
+      },
+      creencias: {
+        asunto: "📥 Tu guía: 7 creencias limitantes sobre la plata",
+        descripcion: 'Aquí está lo que pediste: la guía <strong>"7 creencias limitantes sobre la plata (y cómo no pasárselas a tus hijos)"</strong> — las frases que Carlos Álvarez desenmascaró en el episodio 243, con su reescritura y una tarea de 10 minutos.',
+        boton: "Descargar mi guía →",
+        href: "guia-creencias-limitantes.html",
+        consejo: 'Un consejo: hacé la tarea de la última página hoy. Tu impronta ya está operando — la única pregunta es si la conocés.'
+      },
+      presupuesto: {
+        asunto: "📥 Tu plantilla: Presupuesto por categorías + metas",
+        descripcion: 'Aquí está lo que pediste: la plantilla de <strong>presupuesto por categorías con metas semanales, mensuales y anuales</strong> — la herramienta del hábito que separa a los ricos del resto (episodio 242), con la regla "pagate primero" incluida.',
+        boton: "Descargar mi plantilla →",
+        href: "plantilla-presupuesto.html",
+        consejo: 'Un consejo: agendá tu primera hora del hábito este sábado. Lo que no está en el calendario no existe.'
+      },
+      marca: {
+        asunto: "📥 Tu checklist: Lanzá tu marca personal en 30 días",
+        descripcion: 'Aquí está lo que pediste: el checklist <strong>"Lanzá tu marca personal en 30 días"</strong> — mensaje, canal, contenido y embudo, semana por semana, según el episodio 241. Sin necesidad de ser guapo ni salir a cuadro.',
+        boton: "Descargar mi checklist →",
+        href: "checklist-marca-personal.html",
+        consejo: 'Un consejo: la tarea de la semana 1 toma 15 minutos y define todo lo demás. Hacela hoy, antes de consumir un video más.'
+      }
+    };
+    var r = recursos[new URLSearchParams(location.search).get("r")] || recursos.socios;
+    document.getElementById("asunto").textContent = r.asunto;
+    document.getElementById("descripcion").innerHTML = r.descripcion;
+    var boton = document.getElementById("boton");
+    boton.textContent = r.boton;
+    boton.href = r.href;
+    document.getElementById("consejo").textContent = r.consejo;
+  </script>
 </body>
 </html>

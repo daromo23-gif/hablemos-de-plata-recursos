@@ -6,6 +6,7 @@ episodio: https://www.youtube.com/watch?v=Qvx-moY0hq0
 episodio_titulo: "E241 Tu marca personal como activo financiero"
 cliente: hablemos-de-plata
 descargable: "Checklist: lanzá tu marca personal en 30 días (mensaje, canal y primer contenido)"
+demo_recurso: marca
 ---
 
 Michael Jackson no existe desde 2009. Este año lidera las listas de Spotify por encima de Justin Bieber, Drake, Lady Gaga y Bad Bunny, acaba de "lanzar" una película y genera **$600 millones al año**. Muerto.

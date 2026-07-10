@@ -6,6 +6,7 @@ episodio: https://www.youtube.com/watch?v=8wS2Uyx7Qeo
 episodio_titulo: "E238 Invitado especial: Daniel Moreno"
 cliente: hablemos-de-plata
 descargable: "Plantilla: Acuerdo de reglas de plata entre socios"
+demo_recurso: socios
 ---
 
 En octubre de 1994, cuatro carajillos de 19 años hicieron algo que casi ningún emprendedor hace: constituyeron una sociedad y abrieron una cuenta bancaria para un grupo de comedia que todavía no ganaba ni un colón.

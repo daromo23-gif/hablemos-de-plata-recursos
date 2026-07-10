@@ -31,7 +31,7 @@ mientras tanto el bloque muestra un aviso de "próximamente" solo visible en loc
   </form>
   <div id="gracias-demo" style="display:none">
     <p>✅ <strong>¡Listo!</strong> Te enviamos <em>{{ page.descargable }}</em> a tu correo. Revisá tu bandeja (y el spam, por si acaso).</p>
-    <p class="meta">👉 <a href="{{ '/correo-demo.html' | relative_url }}"><strong>Ver el correo que acaba de llegar →</strong></a> <em>(demo)</em></p>
+    <p class="meta">👉 <a href="{{ '/correo-demo.html' | relative_url }}?r={{ page.demo_recurso | default: 'socios' }}"><strong>Ver el correo que acaba de llegar →</strong></a> <em>(demo)</em></p>
   </div>
   {% endif %}
 </div>
