@@ -23,7 +23,16 @@ mientras tanto el bloque muestra un aviso de "próximamente" solo visible en loc
     });
   </script>
   {% else %}
-  <p class="meta"><em>[Formulario pendiente: falta el form_id de HubSpot del cliente — se configura en _config.yml como hubspot_form_id]</em></p>
+  {% comment %} Modo demo (sin form_id de HubSpot): simula el flujo completo de captura {% endcomment %}
+  <form id="form-demo" onsubmit="document.getElementById('form-demo').style.display='none';document.getElementById('gracias-demo').style.display='block';return false;">
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu correo" required>
+    <button type="submit">Enviámelo →</button>
+  </form>
+  <div id="gracias-demo" style="display:none">
+    <p>✅ <strong>¡Listo!</strong> Te enviamos <em>{{ page.descargable }}</em> a tu correo. Revisá tu bandeja (y el spam, por si acaso).</p>
+    <p class="meta">👉 <a href="{{ '/correo-demo.html' | relative_url }}"><strong>Ver el correo que acaba de llegar →</strong></a> <em>(demo)</em></p>
+  </div>
   {% endif %}
 </div>
 {% endif %}

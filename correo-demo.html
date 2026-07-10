@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Así llega el correo — Demo · Hablemos de plata</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eceef2; font-family: 'Poppins', system-ui, sans-serif; color: #23283b; line-height: 1.65; }
+    .banner-demo {
+      background: #10173a; color: #b8bdd4; text-align: center;
+      padding: 0.6rem 1rem; font-size: 0.82rem;
+    }
+    .banner-demo strong { color: #e62a8d; }
+    .inbox { max-width: 42rem; margin: 1.5rem auto 3rem; padding: 0 1rem; }
+    .correo { background: #fff; border-radius: 14px; box-shadow: 0 2px 14px rgba(16,23,58,0.08); overflow: hidden; }
+    .asunto { padding: 1.3rem 1.6rem 0.4rem; font-size: 1.15rem; font-weight: 600; color: #10173a; }
+    .remitente { display: flex; align-items: center; gap: 0.8rem; padding: 0.6rem 1.6rem 1rem; border-bottom: 1px solid #f0eef3; }
+    .avatar {
+      width: 42px; height: 42px; border-radius: 50%; background: #e62a8d; color: #fff;
+      display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.2rem; flex-shrink: 0;
+    }
+    .remitente .datos { font-size: 0.85rem; color: #646880; }
+    .remitente .datos strong { color: #23283b; font-size: 0.95rem; }
+    .remitente .hora { margin-left: auto; font-size: 0.8rem; color: #9aa0b5; }
+    .cuerpo { padding: 0; }
+    .cuerpo-header { background: #10173a; padding: 1.1rem 1.6rem; }
+    .cuerpo-header span {
+      color: #e62a8d; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+      font-size: 1rem; text-shadow: 0 0 12px rgba(230,42,141,0.45);
+    }
+    .cuerpo-texto { padding: 1.6rem; }
+    .cuerpo-texto p { margin: 0 0 1rem; }
+    .boton-descarga {
+      display: inline-block; margin: 0.6rem 0 1rem; padding: 0.85rem 1.8rem;
+      background: #e62a8d; color: #fff; text-decoration: none; border-radius: 10px; font-weight: 700;
+    }
+    .boton-descarga:hover { background: #c11a73; }
+    .ps { font-size: 0.92rem; color: #646880; border-top: 1px solid #f0eef3; padding-top: 1rem; }
+    .ps a { color: #c11a73; }
+    .pie { padding: 1rem 1.6rem 1.4rem; font-size: 0.75rem; color: #9aa0b5; background: #fafafa; }
+    .pie a { color: #9aa0b5; }
+    .volver { display: block; text-align: center; margin-top: 1.2rem; font-size: 0.88rem; color: #646880; }
+    .volver a { color: #c11a73; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="banner-demo"><strong>DEMO</strong> — Así se ve el correo que recibe el oyente segundos después de dejar su email. Con HubSpot conectado, este envío es automático.</div>
+  <div class="inbox">
+    <div class="correo">
+      <div class="asunto">📥 Tu plantilla: Acuerdo de reglas de plata entre socios</div>
+      <div class="remitente">
+        <div class="avatar">H</div>
+        <div class="datos"><strong>Hablemos de plata</strong><br>recursos@liberfinancultura.com · para mí</div>
+        <div class="hora">9:01 a.m.</div>
+      </div>
+      <div class="cuerpo">
+        <div class="cuerpo-header"><span>💰 Hablemos de plata</span></div>
+        <div class="cuerpo-texto">
+          <p>¡Pura vida!</p>
+          <p>Aquí está lo que pediste: la plantilla <strong>"Acuerdo de reglas de plata entre socios"</strong> — las reglas que Daniel Moreno contó en el episodio 238, listas para llenar y firmar con tus socios <em>antes</em> de que llegue la primera plata.</p>
+          <p style="text-align:center"><a class="boton-descarga" href="plantilla-acuerdo-socios.html">Descargar mi plantilla →</a></p>
+          <p>Un consejo de los que sí saben: no la guardés "para después". La regla #1 se aplica en 20 minutos y es la que sostiene a todas las demás.</p>
+          <p class="ps"><strong>P.D.</strong> Cada lunes sale episodio nuevo — y cada episodio trae su recurso gratis. Los tenés todos en <a href="index.html">el hub de recursos</a>. Y si querés la receta completa de los 7 pasos hacia tu libertad financiera, conocé <a href="https://liberfinancultura.com/masterkit/?utm_source=recursos&utm_medium=email&utm_campaign=podcast">MasterKit</a>.</p>
+        </div>
+      </div>
+      <div class="pie">
+        Recibís este correo porque pediste un recurso gratuito en el hub de Hablemos de plata (Liber Financultura).
+        <a href="#">Darse de baja</a> · San José, Costa Rica
+      </div>
+    </div>
+    <span class="volver"><a href="index.html">← Volver al hub de recursos</a></span>
+  </div>
+</body>
+</html>
