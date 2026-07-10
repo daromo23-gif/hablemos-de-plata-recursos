@@ -1,0 +1,20 @@
+title: Recursos gratis — Hablemos de plata
+description: Guías, resúmenes y herramientas gratuitas de cada episodio del podcast.
+lang: es
+url: "https://daromo23-gif.github.io"
+baseurl: "/hablemos-de-plata-recursos"
+
+collections:
+  recursos:
+    output: true
+    permalink: /recursos/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: recursos
+    values:
+      layout: recurso
+
+exclude:
+  - README.md

@@ -1,0 +1,29 @@
+{% comment %}
+Bloque de captura de email con formulario HubSpot del cliente.
+Se muestra solo si la página define `descargable` en su frontmatter:
+
+  descargable: "Plantilla: acuerdo de reglas de plata entre socios"
+  hubspot_form_id: "xxxx-xxxx"   (opcional; si falta, usa el default de abajo)
+
+El portal de HubSpot de Liber Financultura es 49262916 (confirmado desde su
+landing hs-sites.com). El form_id lo entregan los dueños al cerrar el trato —
+mientras tanto el bloque muestra un aviso de "próximamente" solo visible en local.
+{% endcomment %}
+{% if page.descargable %}
+<div class="cta captura">
+  <h2>📥 Llevate gratis: {{ page.descargable }}</h2>
+  <p>Dejanos tu correo y te lo enviamos ya — junto con los recursos de cada episodio nuevo.</p>
+  {% if page.hubspot_form_id or site.hubspot_form_id %}
+  <script src="https://js.hsforms.net/forms/embed/v2.js" charset="utf-8"></script>
+  <script>
+    hbspt.forms.create({
+      portalId: "49262916",
+      formId: "{{ page.hubspot_form_id | default: site.hubspot_form_id }}",
+      region: "na1"
+    });
+  </script>
+  {% else %}
+  <p class="meta"><em>[Formulario pendiente: falta el form_id de HubSpot del cliente — se configura en _config.yml como hubspot_form_id]</em></p>
+  {% endif %}
+</div>
+{% endif %}

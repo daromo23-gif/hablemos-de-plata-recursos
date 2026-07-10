@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <!-- Quitar esta línea al cerrar el trato con los dueños: evita que Google indexe el sitio mientras es una demo -->
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Identidad del podcast Hablemos de plata (portada: rosa neón sobre azul marino)
+       + naranja MasterKit (#ffab5e) reservado para el botón de compra del curso */
+    :root {
+      --rosa: #e62a8d;
+      --rosa-oscuro: #c11a73;
+      --rosa-claro: #fdf0f7;
+      --marino: #10173a;
+      --naranja: #ffab5e;
+      --naranja-hover: #ff9635;
+      --tinta: #23283b;
+      --gris: #646880;
+      --fondo: #fbfafc;
+      --tarjeta: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, sans-serif;
+      background: var(--fondo);
+      color: var(--tinta);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    header.sitio {
+      background: var(--marino);
+      padding: 1.1rem 1.5rem;
+    }
+    header.sitio a {
+      color: var(--rosa);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-shadow: 0 0 12px rgba(230, 42, 141, 0.45);
+    }
+    header.sitio .tag { display: block; color: #b8bdd4; font-size: 0.78rem; font-weight: 400; text-transform: none; letter-spacing: 0; text-shadow: none; }
+    main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    h1 { line-height: 1.3; font-size: 1.9rem; color: var(--marino); font-weight: 700; }
+    h2 { margin-top: 2.2rem; font-size: 1.35rem; color: var(--marino); font-weight: 600; }
+    blockquote {
+      margin: 1.5rem 0;
+      padding: 0.6rem 1.2rem;
+      border-left: 4px solid var(--rosa);
+      background: var(--tarjeta);
+      font-style: italic;
+      color: var(--gris);
+    }
+    .cta {
+      margin: 2.5rem 0;
+      padding: 1.5rem;
+      background: var(--tarjeta);
+      border: 2px solid var(--rosa);
+      border-radius: 12px;
+    }
+    .cta h2 { margin-top: 0; }
+    .cta a.boton {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.75rem 1.6rem;
+      background: var(--naranja);
+      color: var(--marino);
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+    .cta a.boton:hover { background: var(--naranja-hover); }
+    .captura { background: var(--rosa-claro); }
+    .captura form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
+    .captura input {
+      flex: 1 1 12rem;
+      padding: 0.7rem 0.9rem;
+      border: 1px solid #eec3da;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    .captura button {
+      padding: 0.75rem 1.6rem;
+      background: var(--rosa);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .captura button:hover { background: var(--rosa-oscuro); }
+    .meta { color: var(--gris); font-size: 0.88rem; }
+    ul.tarjetas { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; }
+    ul.tarjetas li {
+      background: var(--tarjeta);
+      border: 1px solid #ece9f1;
+      border-left: 4px solid var(--rosa);
+      border-radius: 10px;
+      padding: 1.1rem 1.3rem;
+    }
+    ul.tarjetas a.titulo { color: var(--marino); font-weight: 600; text-decoration: none; font-size: 1.05rem; line-height: 1.4; display: block; }
+    ul.tarjetas a.titulo:hover { color: var(--rosa-oscuro); }
+    ul.tarjetas p { margin: 0.4rem 0 0; font-size: 0.92rem; color: var(--gris); }
+    .pildora {
+      display: inline-block;
+      margin-top: 0.6rem;
+      font-size: 0.8rem;
+      color: var(--rosa-oscuro);
+      background: var(--rosa-claro);
+      padding: 0.15rem 0.7rem;
+      border-radius: 999px;
+    }
+    footer.sitio {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 1.5rem;
+      color: var(--gris);
+      font-size: 0.85rem;
+      border-top: 1px solid #eae8ef;
+    }
+    a { color: var(--rosa-oscuro); }
+    a:hover { color: var(--marino); }
+    img { max-width: 100%; }
+  </style>
+</head>
+<body>
+  <header class="sitio">
+    <a href="{{ '/' | relative_url }}">💰 Hablemos de plata
+      <span class="tag">Recursos gratis del podcast · Choché & Gus · Liber Financultura</span>
+    </a>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="sitio">
+    Recursos gratuitos del podcast Hablemos de plata. Este contenido es educativo y no constituye asesoría financiera.
+  </footer>
+</body>
+</html>
